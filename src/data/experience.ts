@@ -2,7 +2,7 @@ import type { TimelineEntry } from './types'
 
 export const experience: TimelineEntry[] = [
   {
-    title: 'Digital Solutions Developer Co-op',
+    title: 'Software Developer (Co-op)',
     organization: 'Department of National Defence and Canadian Armed Forces (DND)',
     dates: 'Sept 2026 - Present',
     bullets: [
@@ -13,7 +13,7 @@ export const experience: TimelineEntry[] = [
     ],
   },
   {
-    title: 'Cloud IT Technician',
+    title: 'Cloud & DevOps Developer',
     organization: 'Shared Services Canada (SSC)',
     dates: 'May 2025 - Dec 2025',
     bullets: [
